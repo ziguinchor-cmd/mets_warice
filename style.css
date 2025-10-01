@@ -1,0 +1,379 @@
+/* ----------------- */
+/* Styles généraux   */
+/* ----------------- */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #fff; /* Fond blanc par défaut pour toutes les pages */
+    color: #333;
+    line-height: 1.6;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh; /* hauteur totale de la page */
+}
+
+/* ----------------- */
+/* Image de fond uniquement sur la page d'accueil */
+/* ----------------- */
+body.accueil {
+    background-image: url("images/boutique.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center 20%;
+    color: white;
+}
+
+/* ----------------- */
+/* Centrer le contenu principal sur toute la page */
+/* ----------------- */
+main.centrage {
+    display: flex;
+    flex-direction: column;
+    justify-content: center; /* centre verticalement */
+    align-items: center;     /* centre horizontalement */
+    text-align: center;
+    flex: 1; /* pour pousser le footer en bas */
+    padding: 20px;
+}
+
+/* ----------------- */
+/* En-tête avec animation et peps */
+/* ----------------- */
+header h1 {
+    font-size: 3em;
+    margin: 0 0 10px 0;
+    text-shadow: 2px 2px 5px rgba(0,0,0,0.7);
+    animation: pop 1s ease-out;
+}
+
+header p {
+    font-size: 1.5em;
+    margin: 0 0 20px 0;
+    text-shadow: 1px 1px 3px rgba(0,0,0,0.6);
+}
+
+/* ----------------- */
+/* Bouton dynamique */
+/* ----------------- */
+button#btnSpecialites {
+    padding: 15px 30px;
+    font-size: 18px;
+    background: linear-gradient(45deg, #ff6600, #ffcc33);
+    border: none;
+    border-radius: 10px;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+button#btnSpecialites:hover {
+    transform: scale(1.1);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+}
+
+/* ----------------- */
+/* Animation texte */
+/* ----------------- */
+@keyframes pop {
+    0% { transform: scale(0.5); opacity: 0; }
+    100% { transform: scale(1); opacity: 1; }
+}
+
+/* ----------------- */
+/* Liste des spécialités après clic sur le bouton */
+/* ----------------- */
+#specialites a {
+    display: block;
+    margin: 5px 0;
+    font-size: 18px;
+    text-decoration: none;
+    color: #ff6600;
+    transition: color 0.3s ease;
+}
+
+#specialites a:hover {
+    color: #e55b00;
+    text-decoration: underline;
+}
+
+/* ----------------- */
+/* Pied de page stylé et centré avec peps */
+/* ----------------- */
+footer {
+    background: linear-gradient(90deg, #ff6600, #ffcc33); /* dégradé dynamique */
+    color: white;
+    text-align: center;
+    padding: 25px 10px;
+    font-size: 1.1em;
+    font-weight: bold;
+    box-shadow: 0 -5px 15px rgba(0,0,0,0.3); /* léger relief */
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
+    margin-top: 30px;
+}
+
+footer p {
+    margin: 0;
+    line-height: 1.5;
+    text-shadow: 1px 1px 2px rgba(0,0,0,0.5);
+}
+
+/* ----------------- */
+/* Pages produits (ex : Rissole, Pizza) */
+/* ----------------- */
+.produit {
+    border: 1px solid #ddd;
+    padding: 15px;
+    margin: 15px auto;
+    max-width: 400px;
+    border-radius: 10px;
+    text-align: center;
+    background-color: #f9f9f9;
+}
+
+.produit img {
+    width: 250px;
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+
+.produit h2 {
+    margin: 10px 0;
+}
+
+.produit p {
+    margin: 5px 0;
+}
+
+/* ----------------- */
+/* Responsive       */
+/* ----------------- */
+@media (max-width: 600px) {
+    header h1 {
+    font-size: 2em;      /* Taille moins grosse */
+    color: black;        /* Texte en noir */
+    font-weight: normal; /* Poids normal */
+    text-shadow: none;   /* Supprime l'ombre */
+    text-align: center;  /* Centré */
+}
+
+}
+.navigation {
+    display: flex;
+    justify-content: center; /* centre les flèches */
+    gap: 20px; /* espace entre les flèches */
+    margin: 40px 0;
+}
+
+.navigation .fleche {
+    text-decoration: none;
+    background-color: #ff7f50; /* couleur de bouton */
+    color: white;
+    padding: 10px 20px;
+    border-radius: 10px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.navigation .fleche:hover {
+    background-color: #ff4500; /* couleur au survol */
+    transform: scale(1.1);
+}
+/* Styles généraux pour la page contact */
+body {
+    font-family: 'Arial', sans-serif;
+    background: #fff8f0; /* Fond doux et appétissant */
+    margin: 0;
+    padding: 0;
+    color: #333;
+}
+
+header {
+    background: none; /* supprime la couleur de fond */
+    color: white;     /* texte en blanc */
+    padding: 20px 10px; /* ajuster l’espace si besoin */
+    text-align: center; /* centré */
+}
+
+
+main.contact {
+    max-width: 800px;
+    margin: 50px auto;
+    padding: 20px;
+    background: #fff3e6;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+main.contact p {
+    font-size: 1.2em;
+    margin-bottom: 20px;
+}
+
+main.contact ul {
+    list-style: none;
+    padding: 0;
+    margin-bottom: 20px;
+}
+
+main.contact ul li {
+    font-size: 1.1em;
+    margin: 10px 0;
+    color: #ff6f61; /* Accent color */
+}
+
+.navigation {
+    text-align: center;
+    margin-top: 30px;
+}
+
+.fleche {
+    display: inline-block;
+    text-decoration: none;
+    background: #ff6f61;
+    color: white;
+    padding: 10px 25px;
+    border-radius: 25px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.fleche:hover {
+    background: #ff3b2f;
+    transform: scale(1.05);
+}
+header h1 {
+    font-size: 2em;      /* Taille moins grosse */
+    color: black;        /* Texte en noir */
+    font-weight: normal; /* Poids normal */
+    text-shadow: none;   /* Supprime l'ombre si tu en avais */
+    text-align: center;  /* Centré */
+}
+/* Supprimer la bande derrière le header */
+header {
+    background: none;       /* Pas de fond coloré */
+    padding: 20px 10px;     /* Ajuster l’espace */
+    text-align: center;      /* Centrer le texte */
+}
+
+/* Style du titre */
+header h1 {
+    font-size: 3em;          /* Grand caractère */
+    color: white;            /* Texte blanc */
+    font-weight: bold;       /* Gras pour plus de peps */
+    text-shadow: 2px 2px 5px rgba(0,0,0,0.5); /* Optionnel : ombre pour lisibilité */
+    margin: 0;
+}
+
+header h1, header p {
+    text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.7);
+}
+
+
+/* Styles généraux */
+body {
+    font-family: 'Arial', sans-serif;
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(135deg, #FFE5D9, #FFD7A8); /* dégradé pastel */
+    color: #333;
+}
+
+/* En-tête */
+header {
+    text-align: center;
+    padding: 40px 20px 20px 20px;
+}
+
+header h1 {
+    font-size: 3em;
+    color: #FF6B6B; /* couleur appétissante */
+    text-shadow: 2px 2px 5px rgba(0,0,0,0.2);
+    margin: 0;
+}
+
+/* Contenu principal */
+main.contact {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    padding: 20px;
+}
+
+main.contact section {
+    background: rgba(255, 255, 255, 0.8); /* fond clair semi-transparent */
+    border-radius: 25px; /* coins arrondis */
+    padding: 30px;
+    max-width: 500px;
+    width: 90%;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1); /* ombre douce */
+    text-align: center;
+    animation: fadeIn 1s ease-in-out;
+}
+
+/* Liste des coordonnées */
+main.contact ul {
+    list-style: none;
+    padding: 0;
+}
+
+main.contact ul li {
+    margin: 15px 0;
+    font-size: 1.2em;
+    background: #FFF0E5; /* carte nuageuse */
+    padding: 10px 20px;
+    border-radius: 20px;
+    display: inline-block;
+    width: 80%;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* Bouton retour */
+.navigation a.fleche {
+    display: inline-block;
+    margin-top: 20px;
+    text-decoration: none;
+    padding: 12px 25px;
+    background: linear-gradient(45deg, #FFB347, #FF6B6B);
+    color: white;
+    border-radius: 25px;
+    font-weight: bold;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.navigation a.fleche:hover {
+    transform: scale(1.1);
+    box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+}
+
+/* Animation fade-in */
+@keyframes fadeIn {
+    from {opacity: 0; transform: translateY(20px);}
+    to {opacity: 1; transform: translateY(0);}
+}
+
+
+
+body {
+    font-family: 'Arial', sans-serif;
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(135deg, #FFE5D9, #FFD7A8); /* Même fond pastel que Contact */
+    color: #333;
+}
+.produit {
+    background: rgba(255, 255, 255, 0.9); /* effet nuageux/blanc doux */
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+    text-align: center;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+.produit:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 25px rgba(0,0,0,0.15);
+}
+
